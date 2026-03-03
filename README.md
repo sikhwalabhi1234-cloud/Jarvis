@@ -5,7 +5,7 @@
 
 **An Iron Man inspired AI voice assistant for Windows**
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.12.7-blue?style=for-the-badge&logo=python)](https://python.org)
 [![Groq](https://img.shields.io/badge/AI-Groq%20LLaMA%203.3-orange?style=for-the-badge)](https://groq.com)
 [![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows)](https://microsoft.com/windows)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -68,7 +68,7 @@ Jarvis: "Dictation mode off Sir."
 ## Requirements
 
 - Windows 10 or 11
-- Python 3.8+
+- Python 3.12.7 (developed and tested on this version)
 - Microphone
 - Internet connection (for Google STT and Groq AI)
 - Free Groq API key from https://console.groq.com
