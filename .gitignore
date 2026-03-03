@@ -1,0 +1,44 @@
+# API keys and secrets
+jarvis_config.json
+
+# Voice profile (personal biometric data)
+voice_profile.npy
+
+# Vosk model (large binary, users download themselves)
+vosk-model/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
+vosk-model.zip
